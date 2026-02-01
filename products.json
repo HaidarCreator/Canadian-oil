@@ -1,0 +1,22 @@
+[
+  {
+    "id": "demo-1",
+    "title": "Mobil 1 5W-30 — 4L",
+    "desc": "Full synthétique. Protection avancée.",
+    "stock": 10,
+    "price": 520000,
+    "image": null,
+    "active": true,
+    "createdAt": 1700000000000
+  },
+  {
+    "id": "demo-2",
+    "title": "Castrol Edge 0W-20 — 4L",
+    "desc": "API SP. Pour moteurs récents.",
+    "stock": 6,
+    "price": 550000,
+    "image": null,
+    "active": true,
+    "createdAt": 1701000000000
+  }
+]
